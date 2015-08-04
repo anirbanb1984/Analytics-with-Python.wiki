@@ -1,4 +1,4 @@
-# Exercise 2: Minimal Spanning Tree
+# Exercise 1: Minimal Spanning Tree
 For this problem we ask you to build a function that will compute a minimum spanning tree (MST) for a
 set of n two-dimensional points in Euclidean space.
 API
