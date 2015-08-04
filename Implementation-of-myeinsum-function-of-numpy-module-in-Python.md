@@ -1,4 +1,4 @@
-Exercise 1: EINSUM
+# Exercise 2: EINSUM
 For this problem we ask you to build a function that reproduces the functionality of the einsum function in the
 numpy package does, but you only need to implement a subset of its API. In summary, one should be able to
 replace a call to your function with a call to numpy.einsum using the same arguments and get the same results.
